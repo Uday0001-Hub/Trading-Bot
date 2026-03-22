@@ -1,0 +1,22 @@
+BINANCE_API_KEY = "AhM2Y6niuMTI71HiMb8Qy6rn8fRslACkhY2RvoRpu0AvnzFnxTtXAX4rrw4mmKHL"
+BINANCE_API_SECRET = "w1S3F01r7pQXSxIUAqqvkiGGHnHVZl5wtYVrFg6p1cbOulux10kmQa3pQH6CeDgt"
+TELEGRAM_TOKEN = "7822415468:AAEP2eeN7OpK8jvnh1PGr3mUr0wVlyPJtCo"
+CHAT_ID = "6421295287"
+
+ACCOUNT_BALANCE = 100000
+RISK_PER_TRADE = 0.01
+
+EXCEL_FILE = "trades.xlsx"
+
+pairs = [
+    "BTCUSDT",   
+    "ETHUSDT",   
+    "BNBUSDT",   
+    "SOLUSDT",   
+    "XRPUSDT",   
+    "ADAUSDT",   
+    "AVAXUSDT",  
+    "LINKUSDT",  
+    "ATOMUSDT", 
+    "LTCUSDT"  
+]
